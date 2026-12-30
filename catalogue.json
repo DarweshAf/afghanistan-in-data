@@ -1,6 +1,6 @@
 {
  "kaggle_user": "abdulbasitdarwesh",
- "note": "Strength series published and verified 2026-12-30; 96 datasets, 16 notebooks.",
+ "note": "Strength series published and verified 2026-12-30; 100 datasets, 16 notebooks.",
  "notebooks": [
   "afghanistan-food-prices-what-changed-since-2020",
   "afghanistan-s-mega-projects-qosh-tepa-canal",
@@ -130,7 +130,11 @@
    "afghanistan-technology-power-roadmap-evidence",
    "afghanistan-energy-and-infrastructure-power",
    "afghanistan-intelligence-and-information-power",
-   "afghanistan-ai-power-roadmap-evidence"
+   "afghanistan-ai-power-roadmap-evidence",
+   "afghanistan-agriculture-and-food-power-roadmap",
+   "afghanistan-water-power-rivers-dams-irrigation",
+   "afghanistan-mining-value-add-power",
+   "afghanistan-education-skills-and-youth-power"
   ]
  },
  "strength_series_publishing_in_progress": [],

@@ -1,6 +1,6 @@
 # Afghanistan in Data
 
-Clean, documented datasets and analysis on Afghanistan — **96 public Kaggle datasets** and **16 analysis notebooks** (verified 2026-12-30).
+Clean, documented datasets and analysis on Afghanistan — **100 public Kaggle datasets** and **16 analysis notebooks** (verified 2026-12-30).
 
 Prices, trade, mega projects, investment evidence, Pashto and Dari language and speech data, directories, relations evidence, self-reliance, evidence indexes and viral topics — showing Afghanistan's development, especially since August 2021. Updated monthly.
 
@@ -117,7 +117,7 @@ Curated by Abdul Basit Darwesh with AI assistance for data cleaning, validation 
 - [Famous Afghans Worldwide](https://www.kaggle.com/datasets/abdulbasitdarwesh/famous-afghans-worldwide)
 - [Afghan Saffron Carpets And Dried Fruit Exports](https://www.kaggle.com/datasets/abdulbasitdarwesh/afghan-saffron-carpets-and-dried-fruit-exports)
 
-## Strength and Future Power (10)
+## Strength and Future Power (14)
 
 - [Afghanistan Drone And Aviation Evidence](https://www.kaggle.com/datasets/abdulbasitdarwesh/afghanistan-drone-and-aviation-evidence)
 - [Afghanistan Economic Strength Roadmap Evidence](https://www.kaggle.com/datasets/abdulbasitdarwesh/afghanistan-economic-strength-roadmap-evidence)
@@ -129,6 +129,10 @@ Curated by Abdul Basit Darwesh with AI assistance for data cleaning, validation 
 - [Afghanistan Energy And Infrastructure Power](https://www.kaggle.com/datasets/abdulbasitdarwesh/afghanistan-energy-and-infrastructure-power)
 - [Afghanistan Intelligence And Information Power](https://www.kaggle.com/datasets/abdulbasitdarwesh/afghanistan-intelligence-and-information-power)
 - [Afghanistan Ai Power Roadmap Evidence](https://www.kaggle.com/datasets/abdulbasitdarwesh/afghanistan-ai-power-roadmap-evidence)
+- [Afghanistan Agriculture And Food Power Roadmap](https://www.kaggle.com/datasets/abdulbasitdarwesh/afghanistan-agriculture-and-food-power-roadmap)
+- [Afghanistan Water Power Rivers Dams Irrigation](https://www.kaggle.com/datasets/abdulbasitdarwesh/afghanistan-water-power-rivers-dams-irrigation)
+- [Afghanistan Mining Value Add Power](https://www.kaggle.com/datasets/abdulbasitdarwesh/afghanistan-mining-value-add-power)
+- [Afghanistan Education Skills And Youth Power](https://www.kaggle.com/datasets/abdulbasitdarwesh/afghanistan-education-skills-and-youth-power)
 
 ## Notebooks (16)
 
