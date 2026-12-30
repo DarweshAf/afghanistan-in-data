@@ -1,6 +1,6 @@
 # Afghanistan in Data
 
-Clean, documented datasets and analysis on Afghanistan — **86 public Kaggle datasets** and **16 analysis notebooks** (verified 2026-12-30), plus 10 new strength-series datasets publishing in progress.
+Clean, documented datasets and analysis on Afghanistan — **96 public Kaggle datasets** and **16 analysis notebooks** (verified 2026-12-30).
 
 Prices, trade, mega projects, investment evidence, Pashto and Dari language and speech data, directories, relations evidence, self-reliance, evidence indexes and viral topics — showing Afghanistan's development, especially since August 2021. Updated monthly.
 
@@ -117,20 +117,18 @@ Curated by Abdul Basit Darwesh with AI assistance for data cleaning, validation 
 - [Famous Afghans Worldwide](https://www.kaggle.com/datasets/abdulbasitdarwesh/famous-afghans-worldwide)
 - [Afghan Saffron Carpets And Dried Fruit Exports](https://www.kaggle.com/datasets/abdulbasitdarwesh/afghan-saffron-carpets-and-dried-fruit-exports)
 
-## Strength Series — publishing in progress (10)
+## Strength and Future Power (10)
 
-Links are added only after each Kaggle page is verified live.
-
-- Afghanistan Drone and Aviation Evidence *(publishing in progress)*
-- Afghanistan Economic Strength: Roadmap Evidence *(publishing in progress)*
-- Afghanistan Defence & Security Indicators *(publishing in progress)*
-- How Afghanistan Can Become Strong *(publishing in progress)*
-- Afghanistan to China-Level Strength: Evidence *(publishing in progress)*
-- Afghanistan Mega Industry and Manufacturing Future *(publishing in progress)*
-- Afghanistan Technology Power Roadmap Evidence *(publishing in progress)*
-- Afghanistan Energy and Infrastructure Power *(publishing in progress)*
-- Afghanistan Intelligence and Information Power *(publishing in progress)*
-- Afghanistan AI Power Roadmap Evidence *(publishing in progress)*
+- [Afghanistan Drone And Aviation Evidence](https://www.kaggle.com/datasets/abdulbasitdarwesh/afghanistan-drone-and-aviation-evidence)
+- [Afghanistan Economic Strength Roadmap Evidence](https://www.kaggle.com/datasets/abdulbasitdarwesh/afghanistan-economic-strength-roadmap-evidence)
+- [Afghanistan Defence And Security Indicators](https://www.kaggle.com/datasets/abdulbasitdarwesh/afghanistan-defence-and-security-indicators)
+- [How Afghanistan Can Become Strong](https://www.kaggle.com/datasets/abdulbasitdarwesh/how-afghanistan-can-become-strong)
+- [Afghanistan To China Level Strength Evidence](https://www.kaggle.com/datasets/abdulbasitdarwesh/afghanistan-to-china-level-strength-evidence)
+- [Afghanistan Mega Industry And Manufacturing Future](https://www.kaggle.com/datasets/abdulbasitdarwesh/afghanistan-mega-industry-and-manufacturing-future)
+- [Afghanistan Technology Power Roadmap Evidence](https://www.kaggle.com/datasets/abdulbasitdarwesh/afghanistan-technology-power-roadmap-evidence)
+- [Afghanistan Energy And Infrastructure Power](https://www.kaggle.com/datasets/abdulbasitdarwesh/afghanistan-energy-and-infrastructure-power)
+- [Afghanistan Intelligence And Information Power](https://www.kaggle.com/datasets/abdulbasitdarwesh/afghanistan-intelligence-and-information-power)
+- [Afghanistan Ai Power Roadmap Evidence](https://www.kaggle.com/datasets/abdulbasitdarwesh/afghanistan-ai-power-roadmap-evidence)
 
 ## Notebooks (16)
 
