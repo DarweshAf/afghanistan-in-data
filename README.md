@@ -1,6 +1,6 @@
 # Afghanistan in Data
 
-Clean, documented datasets and analysis on Afghanistan — **100 public Kaggle datasets** and **16 analysis notebooks** (verified 2026-12-30).
+Clean, documented datasets and analysis on Afghanistan — **105 public Kaggle datasets** and **17 analysis notebooks** (verified 2026-12-30).
 
 Prices, trade, mega projects, investment evidence, Pashto and Dari language and speech data, directories, relations evidence, self-reliance, evidence indexes and viral topics — showing Afghanistan's development, especially since August 2021. Updated monthly.
 
@@ -117,7 +117,7 @@ Curated by Abdul Basit Darwesh with AI assistance for data cleaning, validation 
 - [Famous Afghans Worldwide](https://www.kaggle.com/datasets/abdulbasitdarwesh/famous-afghans-worldwide)
 - [Afghan Saffron Carpets And Dried Fruit Exports](https://www.kaggle.com/datasets/abdulbasitdarwesh/afghan-saffron-carpets-and-dried-fruit-exports)
 
-## Strength and Future Power (14)
+## Strength and Future Power (19)
 
 - [Afghanistan Drone And Aviation Evidence](https://www.kaggle.com/datasets/abdulbasitdarwesh/afghanistan-drone-and-aviation-evidence)
 - [Afghanistan Economic Strength Roadmap Evidence](https://www.kaggle.com/datasets/abdulbasitdarwesh/afghanistan-economic-strength-roadmap-evidence)
@@ -133,8 +133,13 @@ Curated by Abdul Basit Darwesh with AI assistance for data cleaning, validation 
 - [Afghanistan Water Power Rivers Dams Irrigation](https://www.kaggle.com/datasets/abdulbasitdarwesh/afghanistan-water-power-rivers-dams-irrigation)
 - [Afghanistan Mining Value Add Power](https://www.kaggle.com/datasets/abdulbasitdarwesh/afghanistan-mining-value-add-power)
 - [Afghanistan Education Skills And Youth Power](https://www.kaggle.com/datasets/abdulbasitdarwesh/afghanistan-education-skills-and-youth-power)
+- [Afghanistan Copper And Iron Steel Value Chains](https://www.kaggle.com/datasets/abdulbasitdarwesh/afghanistan-copper-and-iron-steel-value-chains)
+- [Afghanistan Critical Minerals Value Chain](https://www.kaggle.com/datasets/abdulbasitdarwesh/afghanistan-critical-minerals-value-chain)
+- [Afghanistan Gems Marble Talc Coal Cement Minerals](https://www.kaggle.com/datasets/abdulbasitdarwesh/afghanistan-gems-marble-talc-coal-cement-minerals)
+- [Afghanistan Factory Investment Opportunities](https://www.kaggle.com/datasets/abdulbasitdarwesh/afghanistan-factory-investment-opportunities)
+- [Afghanistan Cheap Internet Roadmap Evidence](https://www.kaggle.com/datasets/abdulbasitdarwesh/afghanistan-cheap-internet-roadmap-evidence)
 
-## Notebooks (16)
+## Notebooks (17)
 
 - [Afghanistan Food Prices What Changed Since 2020](https://www.kaggle.com/code/abdulbasitdarwesh/afghanistan-food-prices-what-changed-since-2020)
 - [Afghanistan S Mega Projects Qosh Tepa Canal](https://www.kaggle.com/code/abdulbasitdarwesh/afghanistan-s-mega-projects-qosh-tepa-canal)
@@ -152,6 +157,7 @@ Curated by Abdul Basit Darwesh with AI assistance for data cleaning, validation 
 - [Pashto Language In Data](https://www.kaggle.com/code/abdulbasitdarwesh/pashto-language-in-data)
 - [Afghanistan Bilateral Relations Analysis](https://www.kaggle.com/code/abdulbasitdarwesh/afghanistan-bilateral-relations-analysis)
 - [Pashto Speech Asr Starter](https://www.kaggle.com/code/abdulbasitdarwesh/pashto-speech-asr-starter)
+- [Invest In Afghanistan Factory Opportunities](https://www.kaggle.com/code/abdulbasitdarwesh/invest-in-afghanistan-factory-opportunities)
 
 ## Monthly update
 

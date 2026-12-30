@@ -1,6 +1,6 @@
 {
  "kaggle_user": "abdulbasitdarwesh",
- "note": "Strength series published and verified 2026-12-30; 100 datasets, 16 notebooks.",
+ "note": "Strength series published and verified 2026-12-30; 105 datasets, 17 notebooks.",
  "notebooks": [
   "afghanistan-food-prices-what-changed-since-2020",
   "afghanistan-s-mega-projects-qosh-tepa-canal",
@@ -17,7 +17,8 @@
   "afghanistan-trade-after-border-closure",
   "pashto-language-in-data",
   "afghanistan-bilateral-relations-analysis",
-  "pashto-speech-asr-starter"
+  "pashto-speech-asr-starter",
+  "invest-in-afghanistan-factory-opportunities"
  ],
  "series": {
   "Broadcast Monitoring and Self-Reliance": [
@@ -134,7 +135,12 @@
    "afghanistan-agriculture-and-food-power-roadmap",
    "afghanistan-water-power-rivers-dams-irrigation",
    "afghanistan-mining-value-add-power",
-   "afghanistan-education-skills-and-youth-power"
+   "afghanistan-education-skills-and-youth-power",
+   "afghanistan-copper-and-iron-steel-value-chains",
+   "afghanistan-critical-minerals-value-chain",
+   "afghanistan-gems-marble-talc-coal-cement-minerals",
+   "afghanistan-factory-investment-opportunities",
+   "afghanistan-cheap-internet-roadmap-evidence"
   ]
  },
  "strength_series_publishing_in_progress": [],
