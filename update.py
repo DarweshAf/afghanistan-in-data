@@ -39,6 +39,12 @@ page = _re.sub(r"\b\d+ clean, documented datasets and \d+ analysis notebooks", f
 page = _re.sub(r"\b\d+ datasets, one evidence standard", f"{total} datasets, one evidence standard", page)
 page = _re.sub(r"\b\d+ datasets and \d+ notebooks", f"{total} datasets and {nb} notebooks", page)
 page = _re.sub(r"\b\d+ datasets, \d+ notebooks", f"{total} datasets, {nb} notebooks", page)
+page = _re.sub(r"Notebooks · \d+", f"Notebooks · {nb}", page)
+from datetime import date as _date
+_long = _date.fromisoformat(d["updated"]).strftime("%-d %B %Y")
+page = _re.sub(r"Catalogue updated \d{1,2} [A-Za-z]+ \d{4}", f"Catalogue updated {_long}", page)
+page = _re.sub(r"Catalogue counts verified on the Kaggle profile, \d{1,2} [A-Za-z]+ \d{4}",
+               f"Catalogue counts verified on the Kaggle profile, {_long}", page)
 sec = ['<section id="catalogue" style="max-width:1100px;margin:0 auto;padding:2rem 1rem;font-family:Georgia,serif">',
  f"<h2>Full catalogue — {total} datasets, {nb} notebooks</h2>",
  f"<p>Updated {d['updated']}.</p>" + (f"<p>{len(pending)} datasets are publishing in progress; links appear after verification.</p>" if pending else "")]
