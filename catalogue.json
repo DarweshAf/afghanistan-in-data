@@ -1,6 +1,6 @@
 {
  "kaggle_user": "abdulbasitdarwesh",
- "note": "Strength series published and verified 2026-12-30; 105 datasets, 17 notebooks.",
+ "note": "Electricity and renewable power dataset and notebook published and verified 2026-12-31; 106 datasets, 18 notebooks.",
  "notebooks": [
   "afghanistan-food-prices-what-changed-since-2020",
   "afghanistan-s-mega-projects-qosh-tepa-canal",
@@ -18,7 +18,8 @@
   "pashto-language-in-data",
   "afghanistan-bilateral-relations-analysis",
   "pashto-speech-asr-starter",
-  "invest-in-afghanistan-factory-opportunities"
+  "invest-in-afghanistan-factory-opportunities",
+  "afghanistan-electricity-a-renewable-future"
  ],
  "series": {
   "Broadcast Monitoring and Self-Reliance": [
@@ -140,9 +141,10 @@
    "afghanistan-critical-minerals-value-chain",
    "afghanistan-gems-marble-talc-coal-cement-minerals",
    "afghanistan-factory-investment-opportunities",
-   "afghanistan-cheap-internet-roadmap-evidence"
+   "afghanistan-cheap-internet-roadmap-evidence",
+   "afghanistan-electricity-and-renewable-power"
   ]
  },
  "strength_series_publishing_in_progress": [],
- "updated": "2026-12-30"
+ "updated": "2026-12-31"
 }
