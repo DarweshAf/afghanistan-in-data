@@ -1,6 +1,6 @@
 # Afghanistan in Data
 
-Clean, documented datasets and analysis on Afghanistan — **106 public Kaggle datasets** and **18 analysis notebooks** (verified 2026-12-31).
+Clean, documented datasets and analysis on Afghanistan — **137 public Kaggle datasets** and **18 analysis notebooks** (verified 2026-12-31).
 
 Prices, trade, mega projects, investment evidence, Pashto and Dari language and speech data, directories, relations evidence, self-reliance, evidence indexes and viral topics — showing Afghanistan's development, especially since August 2021. Updated monthly.
 
@@ -117,7 +117,7 @@ Curated by Abdul Basit Darwesh with AI assistance for data cleaning, validation 
 - [Famous Afghans Worldwide](https://www.kaggle.com/datasets/abdulbasitdarwesh/famous-afghans-worldwide)
 - [Afghan Saffron Carpets And Dried Fruit Exports](https://www.kaggle.com/datasets/abdulbasitdarwesh/afghan-saffron-carpets-and-dried-fruit-exports)
 
-## Strength and Future Power (20)
+## Strength and Future Power (51)
 
 - [Afghanistan Drone And Aviation Evidence](https://www.kaggle.com/datasets/abdulbasitdarwesh/afghanistan-drone-and-aviation-evidence)
 - [Afghanistan Economic Strength Roadmap Evidence](https://www.kaggle.com/datasets/abdulbasitdarwesh/afghanistan-economic-strength-roadmap-evidence)
@@ -139,6 +139,37 @@ Curated by Abdul Basit Darwesh with AI assistance for data cleaning, validation 
 - [Afghanistan Factory Investment Opportunities](https://www.kaggle.com/datasets/abdulbasitdarwesh/afghanistan-factory-investment-opportunities)
 - [Afghanistan Cheap Internet Roadmap Evidence](https://www.kaggle.com/datasets/abdulbasitdarwesh/afghanistan-cheap-internet-roadmap-evidence)
 - [Afghanistan Electricity And Renewable Power](https://www.kaggle.com/datasets/abdulbasitdarwesh/afghanistan-electricity-and-renewable-power)
+- [Afghanistan Gas And Fuel Self Reliance](https://www.kaggle.com/datasets/abdulbasitdarwesh/afghanistan-gas-and-fuel-self-reliance)
+- [Afghanistan Food Self Reliance Wheat Oil Sugar](https://www.kaggle.com/datasets/abdulbasitdarwesh/afghanistan-food-self-reliance-wheat-oil-sugar)
+- [Afghanistan Pharma Industry Future](https://www.kaggle.com/datasets/abdulbasitdarwesh/afghanistan-pharma-industry-future)
+- [Afghanistan Textiles And Garments Power](https://www.kaggle.com/datasets/abdulbasitdarwesh/afghanistan-textiles-and-garments-power)
+- [Afghanistan Railway And Roads Future](https://www.kaggle.com/datasets/abdulbasitdarwesh/afghanistan-railway-and-roads-future)
+- [Afghanistan Banking And Digital Payments Future](https://www.kaggle.com/datasets/abdulbasitdarwesh/afghanistan-banking-and-digital-payments-future)
+- [Afghanistan Tourism Future Evidence](https://www.kaggle.com/datasets/abdulbasitdarwesh/afghanistan-tourism-future-evidence)
+- [Afghanistan Sports Power](https://www.kaggle.com/datasets/abdulbasitdarwesh/afghanistan-sports-power)
+- [Afghanistan Environment And Forests Future](https://www.kaggle.com/datasets/abdulbasitdarwesh/afghanistan-environment-and-forests-future)
+- [Afghanistan Cities And Housing Future](https://www.kaggle.com/datasets/abdulbasitdarwesh/afghanistan-cities-and-housing-future)
+- [Afghanistan Construction Materials Industry](https://www.kaggle.com/datasets/abdulbasitdarwesh/afghanistan-construction-materials-industry)
+- [Afghanistan Plastics And Chemicals Industry](https://www.kaggle.com/datasets/abdulbasitdarwesh/afghanistan-plastics-and-chemicals-industry)
+- [Afghanistan Machinery Assembly Industry](https://www.kaggle.com/datasets/abdulbasitdarwesh/afghanistan-machinery-assembly-industry)
+- [Afghanistan Electronics Assembly Industry](https://www.kaggle.com/datasets/abdulbasitdarwesh/afghanistan-electronics-assembly-industry)
+- [Afghanistan Vehicles And E Bikes Industry](https://www.kaggle.com/datasets/abdulbasitdarwesh/afghanistan-vehicles-and-e-bikes-industry)
+- [Afghanistan Solar Manufacturing Evidence](https://www.kaggle.com/datasets/abdulbasitdarwesh/afghanistan-solar-manufacturing-evidence)
+- [Afghanistan Cold Chain And Logistics](https://www.kaggle.com/datasets/abdulbasitdarwesh/afghanistan-cold-chain-and-logistics)
+- [Afghanistan Livestock And Dairy](https://www.kaggle.com/datasets/abdulbasitdarwesh/afghanistan-livestock-and-dairy)
+- [Afghanistan Poultry Industry Evidence](https://www.kaggle.com/datasets/abdulbasitdarwesh/afghanistan-poultry-industry-evidence)
+- [Afghanistan Fisheries And Aquaculture](https://www.kaggle.com/datasets/abdulbasitdarwesh/afghanistan-fisheries-and-aquaculture)
+- [Afghanistan Irrigation Technology](https://www.kaggle.com/datasets/abdulbasitdarwesh/afghanistan-irrigation-technology)
+- [Afghanistan Seeds And Fertiliser](https://www.kaggle.com/datasets/abdulbasitdarwesh/afghanistan-seeds-and-fertiliser)
+- [Afghanistan Packaging Industry](https://www.kaggle.com/datasets/abdulbasitdarwesh/afghanistan-packaging-industry)
+- [Afghanistan Furniture And Wood](https://www.kaggle.com/datasets/abdulbasitdarwesh/afghanistan-furniture-and-wood)
+- [Afghanistan Leather And Shoes](https://www.kaggle.com/datasets/abdulbasitdarwesh/afghanistan-leather-and-shoes)
+- [Afghanistan Jewellery And Gem Cutting](https://www.kaggle.com/datasets/abdulbasitdarwesh/afghanistan-jewellery-and-gem-cutting)
+- [Afghanistan Marble Processing](https://www.kaggle.com/datasets/abdulbasitdarwesh/afghanistan-marble-processing)
+- [Afghanistan Steel Recycling](https://www.kaggle.com/datasets/abdulbasitdarwesh/afghanistan-steel-recycling)
+- [Afghanistan Waste Recycling Trade](https://www.kaggle.com/datasets/abdulbasitdarwesh/afghanistan-waste-recycling-trade)
+- [Afghanistan E Commerce And Delivery](https://www.kaggle.com/datasets/abdulbasitdarwesh/afghanistan-e-commerce-and-delivery)
+- [Afghanistan Freelancing And Remote Work](https://www.kaggle.com/datasets/abdulbasitdarwesh/afghanistan-freelancing-and-remote-work)
 
 ## Notebooks (18)
 
