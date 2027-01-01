@@ -8,7 +8,7 @@ root = pathlib.Path(__file__).parent
 d = json.loads((root / "catalogue.json").read_text())
 user = d["kaggle_user"]
 total = sum(len(v) for v in d["series"].values())
-nb = len(d["notebooks"]); pending = d["strength_series_publishing_in_progress"]
+nb = d.get("public_notebooks", len(d["notebooks"])); pending = d["strength_series_publishing_in_progress"]
 def title(slug): return slug.replace("-", " ").title()
 lines = ["# Afghanistan in Data", "",
  f"Clean, documented datasets and analysis on Afghanistan — **{total} public Kaggle datasets** and **{nb} analysis notebooks** (verified {d['updated']})." + (f" Plus {len(pending)} datasets publishing in progress." if pending else ""),
@@ -23,7 +23,7 @@ for series, slugs in d["series"].items():
 if pending:
     lines += [f"## Publishing in progress ({len(pending)})", "", "Links are added only after each Kaggle page is verified live.", ""]
     lines += [f"- {t} *(publishing in progress)*" for t in pending] + [""]
-lines += [f"## Notebooks ({nb})", ""]
+lines += [f"## Notebooks ({nb} public; {len(d['notebooks'])} linked below)", ""]
 lines += [f"- [{title(s)}](https://www.kaggle.com/code/{user}/{s})" for s in d["notebooks"]] + [""]
 lines += ["## Monthly update", "",
  "1. Check the Kaggle profile for new/renamed datasets and notebooks.",
@@ -36,6 +36,7 @@ idx = root / "index.html"; page = idx.read_text()
 import re as _re
 page = _re.sub(r"\b\d+ clean, documented Kaggle datasets", f"{total} clean, documented Kaggle datasets", page)
 page = _re.sub(r"\b\d+ clean, documented datasets and \d+ analysis notebooks", f"{total} clean, documented datasets and {nb} analysis notebooks", page)
+page = _re.sub(r"\b\d+ clean, documented Kaggle datasets and \d+ analysis notebooks", f"{total} clean, documented Kaggle datasets and {nb} analysis notebooks", page)
 page = _re.sub(r"\b\d+ datasets, one evidence standard", f"{total} datasets, one evidence standard", page)
 page = _re.sub(r"\b\d+ datasets and \d+ notebooks", f"{total} datasets and {nb} notebooks", page)
 page = _re.sub(r"\b\d+ datasets, \d+ notebooks", f"{total} datasets, {nb} notebooks", page)
@@ -56,7 +57,7 @@ if pending:
     sec.append(f"<h3>Publishing in progress ({len(pending)})</h3><ul>")
     sec += [f"<li>{html.escape(t)} <em>(publishing in progress)</em></li>" for t in pending]
     sec.append("</ul>")
-sec.append("<h3>Notebooks</h3><ul>")
+sec.append(f"<h3>Notebooks ({nb} public; {len(d['notebooks'])} linked below)</h3><ul>")
 sec += [f'<li><a href="https://www.kaggle.com/code/{user}/{s}">{html.escape(title(s))}</a></li>' for s in d["notebooks"]]
 sec.append("</ul></section>")
 section = "\n".join(sec)

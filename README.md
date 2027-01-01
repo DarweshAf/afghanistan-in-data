@@ -1,6 +1,6 @@
 # Afghanistan in Data
 
-Clean, documented datasets and analysis on Afghanistan — **137 public Kaggle datasets** and **18 analysis notebooks** (verified 2026-12-31).
+Clean, documented datasets and analysis on Afghanistan — **138 public Kaggle datasets** and **50 analysis notebooks** (verified 2027-01-01).
 
 Prices, trade, mega projects, investment evidence, Pashto and Dari language and speech data, directories, relations evidence, self-reliance, evidence indexes and viral topics — showing Afghanistan's development, especially since August 2021. Updated monthly.
 
@@ -117,7 +117,7 @@ Curated by Abdul Basit Darwesh with AI assistance for data cleaning, validation 
 - [Famous Afghans Worldwide](https://www.kaggle.com/datasets/abdulbasitdarwesh/famous-afghans-worldwide)
 - [Afghan Saffron Carpets And Dried Fruit Exports](https://www.kaggle.com/datasets/abdulbasitdarwesh/afghan-saffron-carpets-and-dried-fruit-exports)
 
-## Strength and Future Power (51)
+## Strength and Future Power (52)
 
 - [Afghanistan Drone And Aviation Evidence](https://www.kaggle.com/datasets/abdulbasitdarwesh/afghanistan-drone-and-aviation-evidence)
 - [Afghanistan Economic Strength Roadmap Evidence](https://www.kaggle.com/datasets/abdulbasitdarwesh/afghanistan-economic-strength-roadmap-evidence)
@@ -170,8 +170,9 @@ Curated by Abdul Basit Darwesh with AI assistance for data cleaning, validation 
 - [Afghanistan Waste Recycling Trade](https://www.kaggle.com/datasets/abdulbasitdarwesh/afghanistan-waste-recycling-trade)
 - [Afghanistan E Commerce And Delivery](https://www.kaggle.com/datasets/abdulbasitdarwesh/afghanistan-e-commerce-and-delivery)
 - [Afghanistan Freelancing And Remote Work](https://www.kaggle.com/datasets/abdulbasitdarwesh/afghanistan-freelancing-and-remote-work)
+- [Lessons From Developed Countries For Afghanistan](https://www.kaggle.com/datasets/abdulbasitdarwesh/lessons-from-developed-countries-for-afghanistan)
 
-## Notebooks (18)
+## Notebooks (50 public; 47 linked below)
 
 - [Afghanistan Food Prices What Changed Since 2020](https://www.kaggle.com/code/abdulbasitdarwesh/afghanistan-food-prices-what-changed-since-2020)
 - [Afghanistan S Mega Projects Qosh Tepa Canal](https://www.kaggle.com/code/abdulbasitdarwesh/afghanistan-s-mega-projects-qosh-tepa-canal)
@@ -191,6 +192,35 @@ Curated by Abdul Basit Darwesh with AI assistance for data cleaning, validation 
 - [Pashto Speech Asr Starter](https://www.kaggle.com/code/abdulbasitdarwesh/pashto-speech-asr-starter)
 - [Invest In Afghanistan Factory Opportunities](https://www.kaggle.com/code/abdulbasitdarwesh/invest-in-afghanistan-factory-opportunities)
 - [Afghanistan Electricity A Renewable Future](https://www.kaggle.com/code/abdulbasitdarwesh/afghanistan-electricity-a-renewable-future)
+- [Afghanistan Agriculture And Food Powe8D36582Be](https://www.kaggle.com/code/abdulbasitdarwesh/afghanistan-agriculture-and-food-powe8d36582be)
+- [Afghanistan Ai Power Roadmap Evidencee9A76E6984](https://www.kaggle.com/code/abdulbasitdarwesh/afghanistan-ai-power-roadmap-evidencee9a76e6984)
+- [Afghanistan Cheap Internet Roadma4Caaeb826C](https://www.kaggle.com/code/abdulbasitdarwesh/afghanistan-cheap-internet-roadma4caaeb826c)
+- [Afghanistan Copper And Iron Steel Va7B81C44Fc8](https://www.kaggle.com/code/abdulbasitdarwesh/afghanistan-copper-and-iron-steel-va7b81c44fc8)
+- [Afghanistan Critical Minerals V08314Bf93E](https://www.kaggle.com/code/abdulbasitdarwesh/afghanistan-critical-minerals-v08314bf93e)
+- [Afghanistan Defence And Security Dc48A4Ec60](https://www.kaggle.com/code/abdulbasitdarwesh/afghanistan-defence-and-security-dc48a4ec60)
+- [Afghanistan Drone And Aviation Evidence2A1D12Fdb7](https://www.kaggle.com/code/abdulbasitdarwesh/afghanistan-drone-and-aviation-evidence2a1d12fdb7)
+- [Afghanistan Economic Strength Roadma4F20Db44F2](https://www.kaggle.com/code/abdulbasitdarwesh/afghanistan-economic-strength-roadma4f20db44f2)
+- [Afghanistan Education Skills And Y86E332Be9B](https://www.kaggle.com/code/abdulbasitdarwesh/afghanistan-education-skills-and-y86e332be9b)
+- [Afghanistan Electricity And Renew3D85A35746](https://www.kaggle.com/code/abdulbasitdarwesh/afghanistan-electricity-and-renew3d85a35746)
+- [Afghanistan Energy And Infrastruc912D9168Eb](https://www.kaggle.com/code/abdulbasitdarwesh/afghanistan-energy-and-infrastruc912d9168eb)
+- [Afghanistan Factory Investment Opp42E13Be573](https://www.kaggle.com/code/abdulbasitdarwesh/afghanistan-factory-investment-opp42e13be573)
+- [Afghanistan Gas And Fuel Self Reliancefdf94De1Aa](https://www.kaggle.com/code/abdulbasitdarwesh/afghanistan-gas-and-fuel-self-reliancefdf94de1aa)
+- [Afghanistan Gems Marble Talc Coal Cemen0E9B6F7862](https://www.kaggle.com/code/abdulbasitdarwesh/afghanistan-gems-marble-talc-coal-cemen0e9b6f7862)
+- [Afghanistan Intelligence And Informa1B1F75C02B](https://www.kaggle.com/code/abdulbasitdarwesh/afghanistan-intelligence-and-informa1b1f75c02b)
+- [Afghanistan Mega Industry And Manufactur12Cef5C316](https://www.kaggle.com/code/abdulbasitdarwesh/afghanistan-mega-industry-and-manufactur12cef5c316)
+- [Afghanistan Mining Value Add Power5546Ded336](https://www.kaggle.com/code/abdulbasitdarwesh/afghanistan-mining-value-add-power5546ded336)
+- [Afghanistan Technology Power Roadma80222072C0](https://www.kaggle.com/code/abdulbasitdarwesh/afghanistan-technology-power-roadma80222072c0)
+- [Afghanistan To China Level Strengt8C2D9F6993](https://www.kaggle.com/code/abdulbasitdarwesh/afghanistan-to-china-level-strengt8c2d9f6993)
+- [Afghanistan Water Power Rivers Dams Bbadf1C727](https://www.kaggle.com/code/abdulbasitdarwesh/afghanistan-water-power-rivers-dams-bbadf1c727)
+- [How Afghanistan Can Become Strongc4184E94C6](https://www.kaggle.com/code/abdulbasitdarwesh/how-afghanistan-can-become-strongc4184e94c6)
+- [22 Afghanistan Food Self Reliance Wheat Oil Sugar](https://www.kaggle.com/code/abdulbasitdarwesh/22-afghanistan-food-self-reliance-wheat-oil-sugar)
+- [23 Afghanistan Pharma Industry Future](https://www.kaggle.com/code/abdulbasitdarwesh/23-afghanistan-pharma-industry-future)
+- [24 Afghanistan Textiles And Garments Power](https://www.kaggle.com/code/abdulbasitdarwesh/24-afghanistan-textiles-and-garments-power)
+- [25 Afghanistan Railway And Roads Future](https://www.kaggle.com/code/abdulbasitdarwesh/25-afghanistan-railway-and-roads-future)
+- [26 Afghanistan Banking And Digital Payments Future](https://www.kaggle.com/code/abdulbasitdarwesh/26-afghanistan-banking-and-digital-payments-future)
+- [27 Afghanistan Tourism Future Evidence](https://www.kaggle.com/code/abdulbasitdarwesh/27-afghanistan-tourism-future-evidence)
+- [28 Afghanistan Sports Power](https://www.kaggle.com/code/abdulbasitdarwesh/28-afghanistan-sports-power)
+- [29 Afghanistan Environment And Forests Future](https://www.kaggle.com/code/abdulbasitdarwesh/29-afghanistan-environment-and-forests-future)
 
 ## Monthly update
 

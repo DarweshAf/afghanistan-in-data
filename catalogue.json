@@ -1,6 +1,6 @@
 {
  "kaggle_user": "abdulbasitdarwesh",
- "note": "137 datasets, 18 notebooks verified 2026-12-31 (31 strength datasets added).",
+ "note": "138 datasets, 50 public notebooks verified 2027-01-01 (lessons dataset added; notebook list below is the verified linked set).",
  "notebooks": [
   "afghanistan-food-prices-what-changed-since-2020",
   "afghanistan-s-mega-projects-qosh-tepa-canal",
@@ -19,7 +19,36 @@
   "afghanistan-bilateral-relations-analysis",
   "pashto-speech-asr-starter",
   "invest-in-afghanistan-factory-opportunities",
-  "afghanistan-electricity-a-renewable-future"
+  "afghanistan-electricity-a-renewable-future",
+  "afghanistan-agriculture-and-food-powe8d36582be",
+  "afghanistan-ai-power-roadmap-evidencee9a76e6984",
+  "afghanistan-cheap-internet-roadma4caaeb826c",
+  "afghanistan-copper-and-iron-steel-va7b81c44fc8",
+  "afghanistan-critical-minerals-v08314bf93e",
+  "afghanistan-defence-and-security-dc48a4ec60",
+  "afghanistan-drone-and-aviation-evidence2a1d12fdb7",
+  "afghanistan-economic-strength-roadma4f20db44f2",
+  "afghanistan-education-skills-and-y86e332be9b",
+  "afghanistan-electricity-and-renew3d85a35746",
+  "afghanistan-energy-and-infrastruc912d9168eb",
+  "afghanistan-factory-investment-opp42e13be573",
+  "afghanistan-gas-and-fuel-self-reliancefdf94de1aa",
+  "afghanistan-gems-marble-talc-coal-cemen0e9b6f7862",
+  "afghanistan-intelligence-and-informa1b1f75c02b",
+  "afghanistan-mega-industry-and-manufactur12cef5c316",
+  "afghanistan-mining-value-add-power5546ded336",
+  "afghanistan-technology-power-roadma80222072c0",
+  "afghanistan-to-china-level-strengt8c2d9f6993",
+  "afghanistan-water-power-rivers-dams-bbadf1c727",
+  "how-afghanistan-can-become-strongc4184e94c6",
+  "22-afghanistan-food-self-reliance-wheat-oil-sugar",
+  "23-afghanistan-pharma-industry-future",
+  "24-afghanistan-textiles-and-garments-power",
+  "25-afghanistan-railway-and-roads-future",
+  "26-afghanistan-banking-and-digital-payments-future",
+  "27-afghanistan-tourism-future-evidence",
+  "28-afghanistan-sports-power",
+  "29-afghanistan-environment-and-forests-future"
  ],
  "series": {
   "Broadcast Monitoring and Self-Reliance": [
@@ -173,9 +202,11 @@
    "afghanistan-steel-recycling",
    "afghanistan-waste-recycling-trade",
    "afghanistan-e-commerce-and-delivery",
-   "afghanistan-freelancing-and-remote-work"
+   "afghanistan-freelancing-and-remote-work",
+   "lessons-from-developed-countries-for-afghanistan"
   ]
  },
  "strength_series_publishing_in_progress": [],
- "updated": "2026-12-31"
+ "updated": "2027-01-01",
+ "public_notebooks": 50
 }
